@@ -1,0 +1,28 @@
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.userprefs
+*.suo
+*.suo.tmp
+*.sln.docstates
+*.userosscache
+
+## OS Files
+.DS_Store
+Thumbs.db
